@@ -6,7 +6,7 @@ I am a QA Analyst and Acting QA Lead at **Allwyn UK** (formerly Camelot UK Lotte
 I lead testing on regulated, business-critical retail systems: integration, regression,
 SIT, UAT and release readiness across many teams and suppliers.
 
-Outside work, I build my own apps, games and AI agents. I test them the same way I test at work.
+Outside work, in my own time, I build apps, games and AI tools.
 
 ---
 
@@ -20,28 +20,57 @@ Outside work, I build my own apps, games and AI agents. I test them the same way
 
 ---
 
-### 🚀 Independent projects
+### 🚀 Personal projects
 
-The source code for these projects is private. Each link goes to a showcase page
-with screenshots, the tech stack and how I tested it.
+The source code is private. Each link opens a page with pictures, the tech stack and how the project is tested.
 
-| Project | What it is | Stack | Status |
-|---|---|---|---|
-| [**Smart Rolodex**](https://github.com/Amazonean/smart-rolodex) | Contacts and networking app with business-card scanning, QR exchange and AI contact research | Flutter, Supabase, ML Kit, Apple Vision | 🟢 [On Google Play](https://play.google.com/store/apps/details?id=com.smartrolodex.smart_rolodex) |
-| [**Slap Gods**](https://github.com/Amazonean/slap-gods) | 3D browser fighting game with ten gods from African and Egyptian mythology | TypeScript, Three.js, Vite, Blender | 🟡 In development |
-| [**AI Job Search Agent**](https://github.com/Amazonean/ai-job-search-agent) | My own job-search workflow built with **Claude Code** skills and agents | Claude Code, Python, Google Sheets | 🟢 In daily use |
-| [**Cinematic Director Skill**](https://github.com/Amazonean/cinematic-director-skill) | A **Claude Code** skill that turns ideas into AI video production plans | Claude Code, Node.js | 🟡 In development |
-| [**Arvenu**](https://github.com/Amazonean/arvenu) | Find venues by their live "vibe", rated by the crowd | Flutter, Supabase, Google Maps | 🟡 Prototype |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Amazonean/dealbreaker"><img src="images/dealbreaker.jpg" alt="Dealbreaker home page"></a>
+<h4><a href="https://github.com/Amazonean/dealbreaker">Dealbreaker</a> · 🟢 Live</h4>
+A private conversation game for two. Each person answers on their own phone, and the answers show only when both are ready.<br>
+<sub>React · TypeScript · Cloudflare Workers · D1</sub><br>
+<a href="https://dealbreaker-together.amazonean.chatgpt.site/">Play it</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Amazonean/smart-rolodex"><img src="images/smart-rolodex.png" alt="Smart Rolodex app"></a>
+<h4><a href="https://github.com/Amazonean/smart-rolodex">Smart Rolodex</a> · 🟢 On Google Play</h4>
+A contacts app that scans business cards, shares your card by QR code and reminds you to follow up. Published by Molaton.<br>
+<sub>Flutter · Supabase · ML Kit · Apple Vision</sub><br>
+<a href="https://play.google.com/store/apps/details?id=com.smartrolodex.smart_rolodex">Get it</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Amazonean/great-benin"><img src="images/great-benin.jpg" alt="Great Benin game"></a>
+<h4><a href="https://github.com/Amazonean/great-benin">Great Benin | The Oba's Crown</a> · 🟡 In development</h4>
+A 3D stealth and climbing game. A young prince must get the crown out of the city before time runs out.<br>
+<sub>Three.js · JavaScript · Blender</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Amazonean/slap-gods"><img src="images/slap-gods.jpg" alt="Slap Gods game"></a>
+<h4><a href="https://github.com/Amazonean/slap-gods">Slap Gods</a> · 🟡 In development</h4>
+A turn-based 3D fighting game with ten gods from African and Egyptian mythology.<br>
+<sub>Three.js · TypeScript · Vite · Blender</sub>
+</td>
+</tr>
+</table>
 
-Smart Rolodex is published by **[Molaton](https://molaton.org)**, the company I run with my business partner.
+**More projects**
+
+- [**Cinematic Director Skill**](https://github.com/Amazonean/cinematic-director-skill): a **Claude Code** skill that turns ideas into AI video production plans. 🟡 In development
+- [**Arvenu**](https://github.com/Amazonean/arvenu): find venues by their live "vibe", rated by the crowd. 🟡 Prototype
 
 ---
 
 ### 🤖 How I build
 
-I use **Claude Code** (agentic AI coding) to build and test my projects. I write the
-design, set the rules and check every result. My QA background shapes how I work:
-clear requirements, test cases before release, and no release with known open defects.
+I build with AI coding tools, mainly **Claude Code** and ChatGPT. My QA background shapes the work:
+
+- Write the rules first, then build.
+- Automate the checks for the biggest risk. In Dealbreaker that is privacy. In Great Benin it is movement.
+- Look at the real screen. A passed test alone is not enough.
 
 ---
 
