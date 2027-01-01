@@ -22,7 +22,7 @@ Outside work, in my own time, I build apps, games and AI tools.
 
 ### 🚀 Personal projects
 
-The source code is private. Each link opens a page with pictures, the tech stack and how the project is tested.
+The source code is private. Each link opens a page about the project.
 
 <table>
 <tr>
